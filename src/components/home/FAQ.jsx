@@ -5,8 +5,8 @@ import { Link } from 'react-router-dom';
 
 const faqs = [
   {
-    question: "What types of metal scrap do you supply?",
-    answer: "We supply high-purity Copper Scrap (Millberry wire, copper pipes, turnings), Iron Scrap (Heavy Melting Scrap HMS 1 & 2, cast iron, structural steel), and Aluminum Scrap (6063 extrusions, sheets, wire scrap) in custom or bulk lots."
+    question: "What types of waste paper scrap do you supply?",
+    answer: "We supply high-grade Old News Paper Scrap (ONP), Over-Issue Newsprint Scrap (OINP / unprinted newsprint waste), and Waste Paper Craft (OCC corrugated cardboard and brown kraft clippings) in custom or bulk baled lots."
   },
   {
     question: "What grades of waste paper do you trade?",
@@ -14,11 +14,11 @@ const faqs = [
   },
   {
     question: "How are scrap weight and quality verified?",
-    answer: "All shipments undergo weighbridge measurement on government-certified digital scales with instant weight slips. We inspect purity, moisture, and grading before dispatch to guarantee minimal melting loss."
+    answer: "All shipments undergo weighbridge measurement on government-certified digital scales with instant weight slips. We inspect purity, moisture, and grading before dispatch to guarantee minimal contamination."
   },
   {
     question: "Do you supply bulk orders across Gujarat and India?",
-    answer: "Yes, we handle daily and monthly contract supplies for foundries, induction furnaces, and paper recycling plants across Rajkot, Morbi, Ahmedabad, Gujarat, and pan-India."
+    answer: "Yes, we handle daily and monthly contract supplies for paper mills, duplex board units, and packaging plants across Rajkot, Morbi, Ahmedabad, Gujarat, and pan-India."
   },
   {
     question: "How can I get current spot rates or request a quotation?",

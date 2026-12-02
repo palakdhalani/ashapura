@@ -13,38 +13,6 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
 
 const products = [
-  // Metal Scrap
-  {
-    id: 'copper-scrap',
-    title: 'Copper Scrap',
-    category: 'Metal Scrap',
-    tag: 'Highest Demand',
-    description: 'High-purity copper scrap including Millberry bright copper wire, copper pipes, radiator tubes, and industrial turnings. Minimum 99% copper purity, ideal for smelting and foundry ingots.',
-    specs: ['99%+ Copper Purity', 'Millberry / Tube / Wire', 'Moisture Free & Unalloyed', 'Custom Baling Available'],
-    image: '/images/copper-scrap.jpg',
-    inquiryMsg: 'Hello Shree Ashapura Enterprise, I want an inquiry regarding Copper Scrap supply.'
-  },
-  {
-    id: 'iron-scrap',
-    title: 'Iron Scrap',
-    category: 'Metal Scrap',
-    tag: 'Heavy Melting',
-    description: 'Premium heavy melting scrap (HMS 1 & 2), cast iron foundry scrap, structural steel offcuts, and industrial shredded iron. Sourced from certified fabrication units and dismantling projects.',
-    specs: ['HMS 1 & 2 Standards', 'Cast Iron & Structural', 'Certified Weighbridge Slips', 'Bulk Volume Supply'],
-    image: '/images/iron-scrap.jpg',
-    inquiryMsg: 'Hello Shree Ashapura Enterprise, I want an inquiry regarding Iron Scrap supply.'
-  },
-  {
-    id: 'aluminum-scrap',
-    title: 'Aluminum Scrap',
-    category: 'Metal Scrap',
-    tag: 'Industrial Grade',
-    description: 'Sorted aluminum extrusion profiles (alloy 6063), clean aluminum sheets (3000/5000 series), aluminum wire scrap, and clean engine casings with low iron contamination.',
-    specs: ['6063 Extrusion / Sheets', 'Low Contamination (<1%)', 'High Melt Recovery Yield', 'Loose or Bundled'],
-    image: '/images/aluminum-scrap.jpg',
-    inquiryMsg: 'Hello Shree Ashapura Enterprise, I want an inquiry regarding Aluminum Scrap supply.'
-  },
-
   // Waste Paper
   {
     id: 'old-news-paper-scrap',
@@ -80,7 +48,7 @@ const products = [
   }
 ];
 
-const categories = ['All Products', 'Metal Scrap', 'Waste Paper', 'Other Products'];
+const categories = ['All Products', 'Waste Paper', 'Other Products'];
 
 const Services = () => {
   const [activeCategory, setActiveCategory] = useState('All Products');
@@ -123,10 +91,10 @@ const Services = () => {
               transition={{ duration: 0.6 }}
               className="text-3xl md:text-5xl lg:text-6xl font-medium leading-tight"
             >
-              High-Grade <span className="text-secondary">Metal Scrap & Waste Paper</span> Products
+              High-Grade <span className="text-secondary">Waste Paper & Craft</span> Products
             </motion.h2>
             <p className="text-white/70 text-base md:text-lg mt-4 max-w-2xl">
-              Reliable sourcing, strict quality grading, and certified weighbridge dispatch for foundries, smelters, and recycling mills.
+              Reliable sourcing, strict quality grading, and certified weighbridge dispatch for paper mills and recycling units.
             </p>
           </div>
 

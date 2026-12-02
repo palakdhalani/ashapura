@@ -23,8 +23,8 @@ const About = () => {
             className="h-full min-h-[400px] lg:min-h-[600px]"
           >
             <img
-              src="/images/copper-scrap.jpg"
-              alt="Shree Ashapura Enterprise Metal Scrap Yard"
+              src="/images/newspaper-scrap.jpg"
+              alt="Shree Ashapura Enterprise Waste Paper Yard"
               className="w-full h-full object-cover rounded-[2rem] shadow-xl"
             />
           </motion.div>
@@ -55,7 +55,7 @@ const About = () => {
               }}
               className="text-4xl sm:text-5xl font-bold text-primary leading-tight mb-6"
             >
-              {"Sustainable Metal &".split(" ").map((word, index) => (
+              {"Sustainable Paper &".split(" ").map((word, index) => (
                 <motion.span
                   key={`w1-${index}`}
                   variants={blurVariants}
@@ -65,7 +65,7 @@ const About = () => {
                 </motion.span>
               ))}
               <br className="hidden sm:block" />
-              {"Paper Recycling Excellence".split(" ").map((word, index) => (
+              {"Recycling Excellence".split(" ").map((word, index) => (
                 <motion.span
                   key={`w2-${index}`}
                   variants={blurVariants}
@@ -80,7 +80,7 @@ const About = () => {
               variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0 } }}
               className="text-gray-600 mb-8 leading-relaxed text-sm sm:text-base"
             >
-              At <strong className="text-primary font-bold">Shree Ashapura Enterprise</strong>, situated in Aji GIDC, Rajkot, we are a premier merchant and bulk supplier of high-grade metal scrap and waste paper materials. We supply verified Copper Scrap, Heavy Iron Scrap, Aluminum Scrap, and industrial Waste Paper (ONP & Craft) to foundries, induction furnaces, and paper manufacturing plants across Gujarat and India.
+              At <strong className="text-primary font-bold">Shree Ashapura Enterprise</strong>, situated in Aji GIDC, Rajkot, we are a premier merchant and bulk supplier of high-grade waste paper materials. We supply verified Old News Paper Scrap (ONP), News Paper Scrap (OINP), and industrial Waste Paper Craft (OCC & Kraft) to paper manufacturing plants and packaging units across Gujarat and India.
             </motion.p>
 
             <Link

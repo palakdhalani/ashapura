@@ -6,8 +6,8 @@ const testimonials = [
   {
     id: 1,
     name: "Ramesh Patel",
-    role: "Foundry Owner, Rajkot",
-    text: "Shree Ashapura Enterprise has been our go-to supplier for Cast Iron and Copper scrap. Their grading accuracy, low melting loss, and prompt weighbridge slips make trade completely reliable.",
+    role: "Packaging Unit Owner, Rajkot",
+    text: "Shree Ashapura Enterprise has been our go-to supplier for Waste Paper Craft and OCC corrugated scrap. Their grading accuracy, low moisture, and prompt weighbridge slips make trade completely reliable.",
     image: "https://randomuser.me/api/portraits/men/44.jpg"
   },
   {
@@ -20,8 +20,8 @@ const testimonials = [
   {
     id: 3,
     name: "Jayesh Vora",
-    role: "Aluminum Extrusions & Castings, Gujarat",
-    text: "Spot pricing transparency and zero hassle in logistics. Sourcing high-purity aluminum scrap from Shree Ashapura Enterprise has significantly optimized our furnace yield.",
+    role: "Duplex Board Manufacturer, Gujarat",
+    text: "Spot pricing transparency and zero hassle in logistics. Sourcing high-grade newsprint scrap from Shree Ashapura Enterprise has significantly optimized our pulp yield.",
     image: "https://randomuser.me/api/portraits/men/68.jpg"
   }
 ];

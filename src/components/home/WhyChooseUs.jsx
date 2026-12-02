@@ -143,8 +143,8 @@ const WhyChooseUs = () => {
 
             <div className="relative h-[400px] md:h-[500px] lg:h-[600px] w-full overflow-hidden rounded-sm shadow-xl ml-4 md:ml-0">
               <img 
-                src="/images/iron-scrap.jpg" 
-                alt="Shree Ashapura Enterprise Iron Scrap Yard" 
+                src="/images/hero-facility.jpg" 
+                alt="Shree Ashapura Enterprise Recycling Facility" 
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
               />
             </div>
@@ -182,8 +182,8 @@ const WhyChooseUs = () => {
                   className="w-40 h-48 overflow-hidden rounded-sm shadow-xl shrink-0 self-end sm:self-auto"
                 >
                   <img 
-                    src="/images/aluminum-scrap.jpg" 
-                    alt="Aluminum Scrap Stock" 
+                    src="/images/waste-paper-craft.jpg" 
+                    alt="Waste Paper Craft Stock" 
                     className="w-full h-full object-cover"
                   />
                 </motion.div>

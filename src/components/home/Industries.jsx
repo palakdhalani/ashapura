@@ -10,7 +10,7 @@ const industries = [
   },
   {
     title: '2. Sorting & Grading',
-    description: 'Strict segregation by metal grade (Millberry Copper, HMS Iron, 6063 Aluminum) and paper type (ONP, Kraft, OINP).',
+    description: 'Strict segregation by paper grade (ONP, Kraft, OINP, and OCC corrugated scrap) to ensure clean, contaminant-free pulp.',
     icon: Layers
   },
   {
@@ -24,8 +24,8 @@ const industries = [
     icon: Scale
   },
   {
-    title: '5. Fast Mill & Foundry Delivery',
-    description: 'Direct dispatch and timely supply chain support to induction furnaces, casting units, and paper mills.',
+    title: '5. Fast Paper Mill Delivery',
+    description: 'Direct dispatch and timely supply chain support to paper mills, duplex board units, and packaging plants.',
     icon: ShieldCheck
   }
 ];
@@ -74,7 +74,7 @@ const Industries = () => {
               viewport={{ once: true }}
               className="text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.1] mb-6 text-primary"
             >
-              {"From Sourcing to Foundry Delivery".split(" ").map((word, index) => (
+              {"From Sourcing to Paper Mill Delivery".split(" ").map((word, index) => (
                 <motion.span
                   key={index}
                   variants={blurVariants}
@@ -92,7 +92,7 @@ const Industries = () => {
               transition={{ delay: 0.3 }}
               className="text-gray-500 leading-relaxed mb-10 max-w-md text-sm md:text-base"
             >
-              Our structured quality inspection and baling workflow guarantees high melting recovery yield and minimal impurities.
+              Our structured quality inspection and baling workflow guarantees high fiber recovery yield and minimal impurities.
             </motion.p>
 
             <motion.button

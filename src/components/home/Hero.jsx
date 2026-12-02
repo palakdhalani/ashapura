@@ -7,20 +7,20 @@ const slideData = [
   {
     id: 1,
     title: '1. TRUSTED RECYCLING PARTNER',
-    heading: 'Metal Scrap &\nPaper Recycling',
+    heading: 'Waste Paper &\nCraft Paper Recycling',
     image: '/images/hero-facility.jpg'
   },
   {
     id: 2,
-    title: '2. HIGH-GRADE METAL SCRAP',
-    heading: 'Copper, Iron &\nAluminum Scrap',
-    image: '/images/copper-scrap.jpg'
+    title: '2. HIGH-GRADE WASTE PAPER',
+    heading: 'Old Newspaper &\nONP Scrap Supply',
+    image: '/images/newspaper-scrap.jpg'
   },
   {
     id: 3,
     title: '3. BULK PAPER RECYCLING',
     heading: 'Waste Paper &\nCraft Paper Scrap',
-    image: '/images/newspaper-scrap.jpg'
+    image: '/images/waste-paper-craft.jpg'
   },
 ];
 
@@ -96,7 +96,7 @@ const Hero = () => {
           >
             <div className="w-12 h-0.5 bg-secondary mb-4 shadow-sm"></div>
             <p className="text-white font-bold tracking-[0.2em] text-xs uppercase max-w-[320px] leading-relaxed drop-shadow-md">
-              Leading scrap metal and waste paper merchant in Rajkot, Gujarat.
+              Leading waste paper and craft paper recycling merchant in Rajkot, Gujarat.
             </p>
           </motion.div>
         </div>

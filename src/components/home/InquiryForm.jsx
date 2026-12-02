@@ -188,11 +188,6 @@ const InquiryForm = () => {
                 className="w-full px-5 py-4 rounded-2xl bg-[#F8F9FA] border border-transparent focus:border-primary focus:bg-white focus:outline-none transition-all text-sm font-medium text-slate-800 cursor-pointer appearance-none pr-10"
               >
                 <option value="" disabled>Select Product</option>
-                <optgroup label="Metal Scrap">
-                  <option value="Copper Scrap">Copper Scrap</option>
-                  <option value="Iron Scrap">Iron Scrap</option>
-                  <option value="Aluminum Scrap">Aluminum Scrap</option>
-                </optgroup>
                 <optgroup label="Waste Paper">
                   <option value="Old News Paper Scrap (ONP)">Old News Paper Scrap (ONP)</option>
                 </optgroup>
